@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>autoclaw — Autonomous AI Agents</title>
+  <meta name="description" content="autoclaw.cc — Building AI agents that act with intention and autonomy.">
+  <meta property="og:title" content="autoclaw — Autonomous AI Agents">
+  <meta property="og:description" content="Building AI agents that act with intention and autonomy.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoclaw.cc">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Three.js particle canvas -->
+  <canvas id="ink-canvas" aria-hidden="true"></canvas>
+
+  <!-- Brand overlay (top-left) -->
+  <header class="brand">
+    <div class="brand-row">
+      <h1 class="brand-name">autoclaw</h1>
+      <div class="seal" aria-label="AC seal stamp">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="seal-svg">
+          <rect x="4" y="4" width="92" height="92" rx="8" ry="8" fill="none" stroke="#FFF176" stroke-width="5"
+            style="filter: url(#ink-rough)"/>
+          <text x="50" y="58" text-anchor="middle" dominant-baseline="middle"
+            font-family="'Playfair Display', serif" font-weight="700" font-size="38" fill="#FFF176"
+            letter-spacing="2">AC</text>
+          <defs>
+            <filter id="ink-rough">
+              <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="4" result="noise"/>
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+          </defs>
+        </svg>
+      </div>
+    </div>
+    <p class="subtitle">Autonomous AI Agents</p>
+  </header>
+
+  <!-- Links overlay (bottom-left) -->
+  <nav class="nav-links">
+    <a href="https://github.com/autoclaw-cc" target="_blank" rel="noopener noreferrer" class="link-item">
+      <span class="link-label">Org</span>
+      <span class="link-text">github/autoclaw-cc</span>
+    </a>
+    <a href="https://github.com/xpzouying" target="_blank" rel="noopener noreferrer" class="link-item">
+      <span class="link-label">Personal</span>
+      <span class="link-text">github/xpzouying</span>
+    </a>
+  </nav>
+
+  <!-- Contact overlay (bottom-right) -->
+  <footer class="contact">
+    <span class="contact-name">ZY</span>
+    <a href="mailto:xpzouying@gmail.com" class="contact-email">xpzouying@gmail.com</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="particles.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
