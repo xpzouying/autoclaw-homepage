@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>autoclaw — Autonomous AI Agents</title>
+  <meta name="description" content="autoclaw.cc — Building AI agents that act with intention and autonomy.">
+  <meta property="og:title" content="autoclaw — Autonomous AI Agents">
+  <meta property="og:description" content="Building AI agents that act with intention and autonomy.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://autoclaw.cc">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Three.js particle canvas (background layer) -->
+  <canvas id="ink-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="brand-row">
+        <h1 class="brand-name">autoclaw</h1>
+        <div class="seal" aria-label="AC seal stamp">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="seal-svg">
+            <rect x="4" y="4" width="92" height="92" rx="8" ry="8" fill="none" stroke="#FFF176" stroke-width="5"
+              style="filter: url(#ink-rough)"/>
+            <text x="50" y="58" text-anchor="middle" dominant-baseline="middle"
+              font-family="'Playfair Display', serif" font-weight="700" font-size="38" fill="#FFF176"
+              letter-spacing="2">AC</text>
+            <defs>
+              <filter id="ink-rough">
+                <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="4" result="noise"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+            </defs>
+          </svg>
+        </div>
+      </div>
+      <p class="subtitle">Autonomous AI Agents</p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M7 10l5 5 5-5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="philosophy" id="philosophy">
+    <div class="section-inner reveal">
+      <p class="philosophy-text">
+        Building AI agents that act with<br>
+        <span class="highlight">intention</span> and <span class="highlight">autonomy</span>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Ink Brush Divider -->
+  <div class="ink-divider" aria-hidden="true">
+    <svg viewBox="0 0 800 20" preserveAspectRatio="none">
+      <path class="brush-stroke" d="M0,10 Q200,2 400,10 T800,10" fill="none" stroke="#BABABA" stroke-width="1" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- Links Section -->
+  <section class="links" id="links">
+    <div class="section-inner reveal">
+      <a href="https://github.com/autoclaw-cc" target="_blank" rel="noopener noreferrer" class="link-item">
+        <span class="link-label">Organization</span>
+        <span class="link-text">github/autoclaw-cc</span>
+      </a>
+      <a href="https://github.com/xpzouying" target="_blank" rel="noopener noreferrer" class="link-item">
+        <span class="link-label">Personal</span>
+        <span class="link-text">github/xpzouying</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-inner reveal">
+      <p class="contact-name">ZY</p>
+      <a href="mailto:xpzouying@gmail.com" class="contact-email">xpzouying@gmail.com</a>
+    </div>
+    <!-- Ending ink dots decoration -->
+    <div class="ink-dots" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="particles.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
